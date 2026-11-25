@@ -1,11 +1,12 @@
 <div align="center">
+  <img width="160" height="160" alt="보고서 발표판 캐릭터" src="images/logo.png" />
   <h1>AI 블로그 프로젝트 결과 보고서</h1>
   <p><strong>혼자 만든 블로그 프로젝트를 한 편의 보고서(PPT)로 정리해 제출하는 수업 저장소입니다.</strong></p>
   <p>무엇을 만들었는지, 어떤 기술적 고민을 했는지, AI를 어떻게 활용했는지를 담습니다.<br/>
   작성은 Claude로 하는 것이 수업 조건입니다.</p>
 </div>
 
-## 📖 개요
+## 개요
 
 | 구분 | 내용 |
 |---|---|
@@ -19,7 +20,7 @@
 | 파일 이름 | `이름_학번_blog_report.pptx`, `이름_학번_blog_report.pdf` |
 | 학번 형식 | `AIGJ_01_번호3자리` (예: `AIGJ_01_099`) |
 
-## 📋 보고서 목차
+## 보고서 목차
 
 | 목차 | 내용 |
 |---|---|
@@ -53,7 +54,7 @@
 | 작업 환경 설정 | CLAUDE.md, 커스텀 명령, 스킬, MCP |
 | 효과와 한계 | 효과, 검증 방법, 주의할 점 |
 
-## 🗂 디렉터리 구조
+## 디렉터리 구조
 
 `main` 브랜치에는 양식과 안내만 있고, 제출 파일은 `feature/학번` 브랜치의 루트에 둡니다.
 
@@ -66,7 +67,7 @@ ai-blog-report/
 └── 이름_학번_blog_report.pdf           PDF 변환본 (제출 브랜치에만 있음)
 ```
 
-## ▶ 제출 방법
+## 제출 방법
 
 ```mermaid
 flowchart LR
@@ -78,7 +79,7 @@ flowchart LR
 ```
 
 ```bash
-git clone https://github.com/AIP-1/ai-blog-report.git
+git clone https://gitlab.com/nayoungjun0327/ai-blog-report.git
 cd ai-blog-report
 git switch -c feature/AIGJ_01_099            # 본인 학번으로 변경
 # 루트에 이름_학번_blog_report.pptx, 이름_학번_blog_report.pdf 추가
@@ -99,7 +100,7 @@ PPT를 PDF로 바꾸는 방법은 다음과 같습니다.
 - 변환한 PDF를 열어 글꼴, 잘린 글자, 빠진 이미지를 확인합니다.
 - PPT를 고치면 PDF도 다시 변환하고, 같은 브랜치에서 add, commit, push만 다시 합니다.
 
-## ✅ 제출 전 확인
+## 제출 전 확인
 
 - Claude로 보고서를 만들었습니다.
 - 첫 페이지(작성요령)를 지웠습니다.
@@ -111,7 +112,7 @@ PPT를 PDF로 바꾸는 방법은 다음과 같습니다.
 - PPT와 PDF를 루트에 넣었고, 파일 이름이 `이름_학번_blog_report` 형식입니다.
 - `feature/학번` 브랜치에 푸시했습니다.
 
-## 💡 주의할 점
+## 주의할 점
 
 | 하지 않는 것 | 하는 것 |
 |---|---|
